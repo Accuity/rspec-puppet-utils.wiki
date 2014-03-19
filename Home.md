@@ -1,0 +1,1 @@
+Welcome to the rspec-puppet-utils wiki!
