@@ -1,6 +1,5 @@
-rspec-puppet-utils
-***
+### rspec-puppet-utils
 
-Updates
+* [[Release Notes]]
 
 
