@@ -1,3 +1,12 @@
+### v2.0.1
+
+New things:
+* `HieraData::Validator` now supports a list of required files
+* The `load` method of `HieraData::YamlValidator` has been replaced by `load_data` for better readability
+* Load errors are handled differently to allow for a cleaner, more performant spec
+
+There are no breaking changes in this version (hopefully!)
+
 ### v2.0.0
 
 There are a few breaking changes with `MockFunction` in this version.
