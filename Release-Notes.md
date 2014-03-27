@@ -1,3 +1,11 @@
+### v2.0.2
+
+New things:
+* `stub` and `expect` helper methods replace having to do `stubs(:call)` and `expects(:call)`
+* `MockFunction` now wires up a call to `call` so you can do `expect.with(...).once` on `:statement` functions
+
+`stubs(:call)` and `expects(:call)` still work for backwards compatibility.
+
 ### v2.0.1
 
 New things:
