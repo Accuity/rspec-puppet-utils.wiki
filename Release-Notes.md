@@ -1,3 +1,7 @@
+### v2.0.5
+
+Now supports segmented yaml filenames (e.g. foo.bar.yaml) courtesy of @jumanjiman
+
 ### v2.0.2
 
 New things:
