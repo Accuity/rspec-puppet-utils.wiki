@@ -1,3 +1,7 @@
+### v2.0.6
+
+All yaml files can now be validated regardless of file name collisions, thanks to @jumanjiman
+
 ### v2.0.5
 
 Now supports segmented yaml filenames (e.g. foo.bar.yaml) courtesy of @jumanjiman
